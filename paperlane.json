@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "papers": [
+    {
+      "source": "hexagon",
+      "id": "2612.04149",
+      "version": 1,
+      "scope": "Version 1. The finite product allows independent biases and arbitrary joint inputs. Operational results use the channel-specific squared Bell fidelity criterion with finite Kraus encoders and decoders. No general coding theorem or qutrit-environment extension is asserted.",
+      "results": [
+        {
+          "label": "Theorem 1.1 (heterogeneous products)",
+          "declaration": "AllParameterPlatypus.max_coherent_information_nats",
+          "source_path": "Solution.lean",
+          "source_line": 137,
+          "note": "Exact finite-block coherent-information maximum in nats with the biases normalized by max(s,1-s)."
+        },
+        {
+          "label": "Theorem 1.1 (regularization)",
+          "declaration": "AllParameterPlatypus.regularized_coherent_information",
+          "source_path": "Solution.lean",
+          "source_line": 146,
+          "note": "Homogeneous regularized coherent information in bits per use."
+        },
+        {
+          "label": "Theorem 1.1 (symmetric scalar)",
+          "declaration": "AllParameterPlatypus.C_half",
+          "source_path": "Solution.lean",
+          "source_line": 164,
+          "note": "C(1/2) equals the golden ratio."
+        },
+        {
+          "label": "Theorem 1.1 (symmetric regularization)",
+          "declaration": "AllParameterPlatypus.symmetric_regularized_coherent_information",
+          "source_path": "Solution.lean",
+          "source_line": 207,
+          "note": "Regularized coherent information at bias 1/2."
+        },
+        {
+          "label": "Theorem 1.1 (operational capacity)",
+          "declaration": "AllParameterPlatypus.operational_capacity",
+          "source_path": "Solution.lean",
+          "source_line": 216,
+          "note": "Channel-specific coding and converse for every bias in [0,1]."
+        },
+        {
+          "label": "Theorem 1.1 (capacity equality)",
+          "declaration": "AllParameterPlatypus.operational_equals_regularization",
+          "source_path": "Solution.lean",
+          "source_line": 222,
+          "note": "The operational value equals regularized coherent information for this family."
+        },
+        {
+          "label": "Theorem 1.1 (symmetric capacity)",
+          "declaration": "AllParameterPlatypus.symmetric_operational_capacity",
+          "source_path": "Solution.lean",
+          "source_line": 226,
+          "note": "The symmetric operational value is log base two of the golden ratio."
+        }
+      ]
+    }
+  ]
+}
